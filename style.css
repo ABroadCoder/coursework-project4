@@ -1,0 +1,172 @@
+* {
+  padding: 0;
+  border: none;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f3f3f3;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 102px;
+  width: 100%;
+  background-color: #333333;
+  color: #e0e0e0;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+#filters-container {
+  padding: 0 0 0 32px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.filter {
+  padding-left: 10px;
+  height: 49.6px;
+  border: #333333 solid 1px;
+  border-radius: 15px;
+}
+
+#population-filter-group {
+  margin-bottom: 5px;
+  padding-top: 24px;
+}
+
+#name-filter {
+  width: 240px;
+}
+
+#region-filter {
+  width: 170px;
+}
+
+#population-filter {
+  width: 200px;
+}
+
+#population-filter-group > p {
+  color: grey;
+  font-size: 12px;
+}
+
+main {
+  margin: 0 32px 10px 32px;
+}
+
+#country-cards-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.country-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 28.8px;
+  justify-content: flex-start;
+  gap: 4.32px;
+  background-color: #e0e0e0;
+  transition: all 300ms;
+}
+
+.country-card:hover {
+  background-color: rgb(20, 22, 25);
+  box-shadow: 5px 5px grey;
+  color: #e0e0e0;
+  cursor: pointer;
+}
+
+.country-card > img {
+  width: 200px;
+  height: 105px;
+  object-fit: contain;
+  object-position: left;
+}
+
+.country-name {
+  font-size: 20px;
+  text-align: left;
+}
+
+.button {
+  height: 38.4px;
+  border: solid black 1px;
+  background-color: #333333;
+  color: #e0e0e0;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: all 300ms;
+}
+
+#show-more-button {
+  margin: 0 32px 40px 32px;
+  padding: 5px 15px 5px 15px;
+}
+
+#back-button {
+  margin: 32px 32px 40px 32px;
+  padding: 5px 50px 5px 50px;
+}
+
+.button:hover {
+  background-color: lightslategrey;
+  box-shadow: 5px 5px grey;
+  color: black;
+  cursor: pointer;
+}
+
+#name-and-flag-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#name-and-flag-container h2 {
+  font-size: 30px;
+  padding: 20px;
+}
+
+.name-and-flag-container__flag {
+  max-width: 500px;
+}
+
+#data-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0 0 0;
+  border: none;
+  margin: 15px;
+}
+
+#data-container label {
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}

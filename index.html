@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Country Explorer</title>
+  </head>
+  <body>
+    <header>
+      <img src="assets\world.png" />
+      <h1>Country Explorer</h1>
+    </header>
+    <div id="filters-container">
+      <div class="filter-group" id="country-filter-group">
+        <label for="country-filter">Search by Country Name:</label>
+        <input
+          class="filter"
+          id="name-filter"
+          type="text"
+          placeholder="Enter Country Name"
+        />
+      </div>
+      <div class="filter-group" id="region-filter-group">
+        <label for="region-filter">Select a Region:</label>
+        <select class="filter" id="region-filter">
+          <option>All Regions</option>
+          <option>Africa</option>
+          <option>Americas</option>
+          <option>Asia</option>
+          <option>Europe</option>
+          <option>Oceania</option>
+        </select>
+      </div>
+      <div class="filter-group" id="population-filter-group">
+        <label for="population-filter">Search by Population:</label>
+        <input
+          class="filter"
+          id="population-filter"
+          type="number"
+          placeholder="0"
+          min="0"
+          max="1500000000"
+          step="10000"
+        />
+        <p>Max - 1.5 Billion (1500000000)</p>
+      </div>
+    </div>
+    <main>
+      <div id="country-cards-container"></div>
+    </main>
+    <button id="show-more-button" class="button">Show More</button>
+  </body>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</html>
